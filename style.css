@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: lightgrey;
+}
+
+.container {
+
+}
+
+main {
+    display: flex;
+    justify-content: center;
+
+}
+
+.wrapper{
+    display: grid;
+    min-height: 34.375rem;
+}
+
+.head {
+    display: flex;
+    justify-content: space-around;
+    width: 34.375rem;
+    height: 5.625rem;
+    align-items: center;
+    background-color: #fff;
+    position: relative;
+}
+
+input, select, button {
+    height: 2.625rem;
+}
+
+input{
+    width: 3.813rem;
+    border: 0.1px #E5E5E5 solid;
+}
+
+select {
+    width: 19.5rem;
+    border-radius: 6px;
+    padding: 0 10px;
+    -webkit-appearance: none;
+    border: #9CA3AF 1px solid;
+}
+
+.svg {
+    position: absolute;
+    height: 8px;
+    top: 40px;
+    left: 125px;
+    color: #9CA3AF
+}
+
+button {
+    width: 7.688rem;
+    border: #9CA3AF solid 1px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.colorful{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+}
